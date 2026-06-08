@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: techstore
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: MONGODB_URI
+        sync: false   # se configura manualmente en el panel de Render
+      - key: JWT_SECRET
+        generateValue: true
